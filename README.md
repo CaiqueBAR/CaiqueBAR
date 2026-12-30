@@ -52,7 +52,7 @@ Uma placa que lê a posição da bola e se inclina para trazê-la ao centro. Pro
 
 Uma mão robótica impressa em 3D, com software que lê a contração do músculo.<br>
 <sub>Arduino, C++, Python, EMG</sub><br>
-[Estudo de caso](https://caiquebar.github.io/projetos/braco-mecanico/) · [Ver o código](https://github.com/CaiqueBAR/handofgod)
+[Estudo de caso](https://caiquebar.github.io/projetos/braco-mecanico/)
 
 <br clear="left">
 
